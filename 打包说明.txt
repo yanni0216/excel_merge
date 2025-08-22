@@ -1,0 +1,34 @@
+📦 Excel合并工具 - 打包分发说明
+
+🎯 最简单的分发方式：
+
+方法一：直接打包整个文件夹
+1. 选中整个 excelmerge 文件夹
+2. 右键选择"压缩"（Mac）或"发送到 > 压缩文件夹"（Windows）
+3. 得到 excelmerge.zip 文件
+4. 把这个zip文件发给别人即可
+
+方法二：选择核心文件打包
+必需文件：
+✅ merge_excel.py      （核心程序）
+✅ run.py             （一键运行版本）
+✅ requirements.txt   （依赖列表）
+✅ README.md          （使用说明）
+✅ install.bat        （Windows安装脚本）
+✅ install.sh         （Mac/Linux安装脚本）
+✅ start.bat          （Windows启动脚本）
+✅ start.sh           （Mac/Linux启动脚本）
+
+可选文件：
+📁 data/              （示例数据，可以删除节省空间）
+📄 使用说明.txt       （中文简要说明）
+📄 setup.py          （高级用户用的）
+
+🚀 用户使用步骤：
+1. 解压zip文件
+2. Windows用户：双击 install.bat 然后双击 start.bat
+3. Mac/Linux用户：双击 install.sh 然后双击 start.sh
+
+💡 提示：
+- 如果要节省空间，可以删除 data 文件夹（39个示例Excel文件）
+- 删除后压缩包会从141KB减少到约10KB

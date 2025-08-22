@@ -1,0 +1,29 @@
+Excel文件合并工具使用说明
+
+功能：将多个字段相同的Excel文件合并成一个，只保留一行字段名
+
+使用方法：
+
+1. 命令行模式：
+   python merge_excel.py -d 目录路径 -o 输出文件名 -p 文件模式
+   
+   示例：
+   - 合并当前目录下所有xlsx文件：python merge_excel.py
+   - 合并指定目录：python merge_excel.py -d /path/to/excel/files
+   - 指定输出文件：python merge_excel.py -o result.xlsx
+   - 指定文件模式：python merge_excel.py -p "*.xls"
+
+2. 交互模式：
+   直接运行 python merge_excel.py
+   按提示输入目录、输出文件名和文件匹配模式
+
+3. 使用示例：
+   - 准备多个字段相同的Excel文件放在同一目录下
+   - 运行脚本，程序会自动合并所有文件
+   - 合并后的文件将保存在指定位置
+
+注意事项：
+- 确保所有Excel文件字段名完全一致
+- 程序会自动跳过空文件
+- 输出文件不要与输入文件同名，避免覆盖
+- 需要安装pandas和openpyxl库：pip install pandas openpyxl
